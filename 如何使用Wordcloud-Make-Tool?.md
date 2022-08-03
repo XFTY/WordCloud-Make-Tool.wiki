@@ -1,1 +1,0 @@
-请参考[wiki:如何使用](https://github.com/XFTY/WordCloud-Make-Tool/wiki/%E8%BD%AF%E4%BB%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
