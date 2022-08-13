@@ -1,5 +1,6 @@
 ---
 # 欢迎来到wordcloud-make-tool wiki!  
+---
 
 # 目录
 [函数使用说明](https://github.com/XFTY/WordCloud-Make-Tool/wiki/%E5%87%BD%E6%95%B0%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)  
